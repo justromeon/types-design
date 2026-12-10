@@ -17,7 +17,9 @@ common warnings
 
 library
     import:           warnings
-    exposed-modules:  Original
+    exposed-modules:
+        Contact
+        Part1.Contact
     -- other-modules:
     -- other-extensions:
     build-depends:
