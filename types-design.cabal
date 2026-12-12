@@ -15,6 +15,7 @@ extra-doc-files:    CHANGELOG.md
 common shared
     default-extensions:
         OverloadedStrings
+        OverloadedRecordDot
     ghc-options:
         -Wall
 
@@ -28,6 +29,11 @@ library
         Part2.Sample
         Part2.StateCode
         Part2.ZipCode
+        Part3.Contact
+        Part3.EmailAddress
+        Part3.Sample
+        Part3.StateCode
+        Part3.ZipCode
     -- other-modules:
     -- other-extensions:
     build-depends:
