@@ -28,7 +28,7 @@ data PostalAddress = PostalAddress
 
 data PostalContactInfo = PostalContactInfo
   { address :: PostalAddress
-  , isAdressValid :: Bool
+  , isAddressValid :: Bool
   }
   deriving (Show, Eq)
 
