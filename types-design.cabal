@@ -12,24 +12,33 @@ build-type:         Simple
 extra-doc-files:    CHANGELOG.md
 -- extra-source-files:
 
-common warnings
-    ghc-options: -Wall
+common shared
+    default-extensions:
+        OverloadedStrings
+    ghc-options:
+        -Wall
 
 library
-    import:           warnings
+    import:           shared
     exposed-modules:
         Contact
         Part1.Contact
+        Part2.Contact
+        Part2.EmailAddress
+        Part2.Sample
+        Part2.StateCode
+        Part2.ZipCode
     -- other-modules:
     -- other-extensions:
     build-depends:
         base ^>=4.20.2.0,
-        text
+        text,
+        email-validate
     hs-source-dirs:   src
     default-language: GHC2021
 
 executable types-design
-    import:           warnings
+    import:           shared
     main-is:          Main.hs
     -- other-modules:
     -- other-extensions:
@@ -41,7 +50,7 @@ executable types-design
     default-language: GHC2021
 
 test-suite types-design-test
-    import:           warnings
+    import:           shared
     default-language: GHC2021
     -- other-modules:
     -- other-extensions:
