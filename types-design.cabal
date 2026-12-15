@@ -46,13 +46,21 @@ library
         Part5.Sample
         Part5.StateCode
         Part5.ZipCode
+        Part6.Contact
+        Part6.EmailAddress
+        Part6.EmailContactInfo
+        Part6.PersonalName
+        Part6.StateCode
+        Part6.WrappedText
+        Part6.ZipCode
     -- other-modules:
     -- other-extensions:
     build-depends:
         base ^>=4.20.2.0,
         text,
         email-validate,
-        time
+        time,
+        containers
     hs-source-dirs:   src
     default-language: GHC2021
 
