@@ -53,6 +53,10 @@ library
         Part6.StateCode
         Part6.WrappedText
         Part6.ZipCode
+        Part7.CartQty
+        Part7.Ids
+        Part7.SafeDate
+        Part7.Timeout
     -- other-modules:
     -- other-extensions:
     build-depends:
